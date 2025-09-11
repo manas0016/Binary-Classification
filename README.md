@@ -1,8 +1,3 @@
-# CS771 Mini Project - Binary Classification Ensemble
-
-## Instructor
-*Prof. Piyush Rai*
-
 ## Project Overview
 This project focuses on developing and evaluating binary classification models for three distinct datasets derived from an original raw dataset. Each dataset represents the same underlying data but with different feature representations. The goal is to identify the best-performing model based on validation accuracy and demonstrate the benefits of combining complementary information from different feature types.
 
